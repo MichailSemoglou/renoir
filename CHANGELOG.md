@@ -16,8 +16,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   display values instead of the Licorice and Lamp Black values previously
   assigned to them.
 - **Artist pigment chronology and descriptions**: Naples Yellow uses c. 1500
-  BCE for early lead-antimonate colorant use, with its date basis recorded in
-  the deposit metadata. Phthalo Blue, Cobalt Violet, Cobalt Teal, Lamp Black,
+  BCE for early lead-antimonate colorant use, with its date basis documented in
+  `README.md`. Phthalo Blue, Cobalt Violet, Cobalt Teal, Lamp Black,
   Mars Black, and Caput Mortuum descriptions now match their encoded colors
   and documented working properties.
 - **Curriculum documentation**: the tutorial index lists all 18 notebooks,

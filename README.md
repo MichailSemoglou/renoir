@@ -473,8 +473,10 @@ mixtures. Each entry has these fields:
 
 Dating combines discovery, first use, and market-availability conventions, so
 `year_introduced` must not be interpreted as a uniform artist-market cutoff.
-Where color cannot distinguish natural from synthetic forms, the entry uses
-the natural designation and date. Null `ci_name` values cover mixtures and
+For Naples Yellow, c. 1500 BCE denotes early lead-antimonate colorant evidence,
+not its later use in European paintings around 1600 CE. Where color cannot
+distinguish natural from synthetic forms, the entry uses the natural
+designation and date. Null `ci_name` values cover mixtures and
 other colorants without a Color Index generic name; they are included in
 `name()` and `historical_pigment_probability()`, but excluded from
 `closest_pigment()` matching. A missing `year_discontinued` means that the
