@@ -1,6 +1,17 @@
 Changelog
 =========
 
+3.11.1 (2026-11-29)
+-------------------
+
+Fixed
+~~~~~
+
+- Artist pigment reference colors: Cadmium Red Light now uses the Jackson's Professional Oil Paint PR108 display value, Cobalt Violet the Winsor & Newton PV14 display value, and Cobalt Teal the Golden PG50 display value. Lamp Black and Mars Black now use their respective Winsor & Newton display values instead of the Licorice and Lamp Black values previously assigned to them
+- Artist pigment chronology and descriptions: Naples Yellow uses c. 1500 BCE for early lead-antimonate colorant use, with its date basis recorded in the deposit metadata. Phthalo Blue, Cobalt Violet, Cobalt Teal, Lamp Black, Mars Black, and Caput Mortuum descriptions now match their encoded colors and documented working properties
+- Curriculum documentation: the tutorial index lists all 18 notebooks, including the Delta-E backend comparison
+- Source distribution contents: local-only Zenodo staging files are excluded from wheels and source archives
+
 3.11.0 (2026-11-25)
 -------------------
 
