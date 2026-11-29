@@ -400,10 +400,10 @@ class TestColorProvenanceScore:
         assert result["flagged"] == []
 
     def test_discontinued_pigment_reports_discontinuation_year(self, analyzer):
-        # Nearest close match is Manganese Blue, discontinued 1990
-        result = analyzer.colour_provenance_score([(0, 155, 150)], 1995)
+        # Nearest close match is Mummy Brown, discontinued 1964
+        result = analyzer.colour_provenance_score([(130, 75, 39)], 1965)
         assert len(result["flagged"]) == 1
-        assert "discontinued 1990" in result["flagged"][0]["reason"]
+        assert "discontinued 1964" in result["flagged"][0]["reason"]
 
     def test_historic_palette_not_flagged(self, analyzer):
         # Ochre, vermilion, and ivory black were all available in 1700

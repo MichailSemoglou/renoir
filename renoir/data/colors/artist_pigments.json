@@ -196,11 +196,11 @@
   },
   {
     "name": "Cadmium Red Light",
-    "hex": "#FF033E",
+    "hex": "#C82613",
     "rgb": [
-      255,
-      3,
-      62
+      200,
+      38,
+      19
     ],
     "ci_name": "PR108",
     "family": "Red",
@@ -313,15 +313,15 @@
   },
   {
     "name": "Cobalt Violet",
-    "hex": "#8B00FF",
+    "hex": "#974287",
     "rgb": [
-      139,
-      0,
-      255
+      151,
+      66,
+      135
     ],
     "ci_name": "PV14",
     "family": "Violet",
-    "description": "Delicate, semi-opaque violet",
+    "description": "Delicate, semi-transparent reddish violet",
     "year_introduced": 1859
   },
   {
@@ -425,7 +425,7 @@
     ],
     "ci_name": "PB15",
     "family": "Blue",
-    "description": "Intense, transparent blue-green",
+    "description": "Intense, transparent deep blue",
     "year_introduced": 1935
   },
   {
@@ -570,7 +570,7 @@
     "ci_name": "PY41",
     "family": "Yellow",
     "description": "Opaque, warm pale yellow",
-    "year_introduced": -500
+    "year_introduced": -1500
   },
   {
     "name": "Aureolin",
@@ -626,28 +626,28 @@
   },
   {
     "name": "Lamp Black",
-    "hex": "#1A1110",
-    "rgb": [
-      26,
-      17,
-      16
-    ],
-    "ci_name": "PBk6",
-    "family": "Black",
-    "description": "Cool, neutral black",
-    "year_introduced": -40000
-  },
-  {
-    "name": "Mars Black",
     "hex": "#0C0B0A",
     "rgb": [
       12,
       11,
       10
     ],
+    "ci_name": "PBk6",
+    "family": "Black",
+    "description": "Deep, neutral carbon black",
+    "year_introduced": -40000
+  },
+  {
+    "name": "Mars Black",
+    "hex": "#161617",
+    "rgb": [
+      22,
+      22,
+      23
+    ],
     "ci_name": "PBk11",
     "family": "Black",
-    "description": "Opaque, neutral black",
+    "description": "Opaque, cool neutral black",
     "year_introduced": 1920
   },
   {
@@ -744,15 +744,15 @@
   },
   {
     "name": "Cobalt Teal",
-    "hex": "#007BA7",
+    "hex": "#00A1A1",
     "rgb": [
       0,
-      123,
-      167
+      161,
+      161
     ],
     "ci_name": "PG50",
     "family": "Blue",
-    "description": "Bright, opaque blue-green",
+    "description": "Bright, semi-opaque blue-green",
     "year_introduced": 1930
   },
   {
@@ -1183,7 +1183,7 @@
     ],
     "ci_name": "PR102",
     "family": "Brown",
-    "description": "Transparent, lightfast red-brown natural iron oxide",
+    "description": "Lightfast red-brown calcined natural iron oxide",
     "year_introduced": 1600
   },
   {
