@@ -38,7 +38,7 @@ dependencies = [
 [tool.setuptools.packages.find]
 where = ["."]
 include = ["renoir*"]
-exclude = ["tests*", "examples*"]
+exclude = ["tests*", "examples*", "renoir.data.zenodo_data*"]
 
 [tool.setuptools.package-data]
 renoir = ["data/colors/*.json", "py.typed"]
