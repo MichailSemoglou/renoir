@@ -55,10 +55,10 @@ docs/_build/
 .coverage
 htmlcov/
 
-# Data (don't commit large datasets)
+# Data (don't commit large datasets at the repository root)
 *.h5
 *.hdf5
-data/
+/data/
 datasets/
 
 # Temporary files
@@ -75,7 +75,6 @@ xaixarts2027/
 
 # Internal planning and strategy documents (not for public repo)
 ROADMAP.md
-REVIEW_DATASET.md
 softwarex_paper/
 jose_paper/
 references/
@@ -83,6 +82,11 @@ references/
 # JOHD data paper and deposit staging (the dataset's canonical public
 # record is the Zenodo deposit, not this repository)
 johd_paper/
+
+# Local dataset deposit tooling and its tests
+/renoir/data/zenodo_data/
+/scripts/
+/tests/test_zenodo_deposit.py
 
 # Graphical abstract / pedagogical arc — generator scripts and generated artefacts
 create_graphical_abstract.py

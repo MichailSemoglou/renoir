@@ -1,7 +1,7 @@
 Tutorials
 =========
 
-renoir ships with a 17-notebook progressive curriculum. The notebooks are
+renoir ships with an 18-notebook progressive curriculum. The notebooks are
 located in the ``examples/color_analysis/`` directory and can be opened with
 Jupyter Lab or Jupyter Notebook.
 
@@ -63,6 +63,9 @@ Jupyter Lab or Jupyter Notebook.
    * - 17
      - Capstone Project
      - SHAP, explainable AI
+   * - 18
+     - Delta-E Backend Comparison
+     - CIEDE2000, Oklab, benchmark comparison
 
 Running the Notebooks
 ---------------------

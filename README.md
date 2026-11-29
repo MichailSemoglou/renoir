@@ -471,19 +471,23 @@ mixtures. Each entry has these fields:
 | `year_introduced` | integer | Approximate introduction or availability year; negative values denote BCE |
 | `year_discontinued` | integer, optional | Documented discontinuation or last recorded trade appearance |
 
-Dating combines discovery, first use, and market-availability conventions, as
-noted for individual entries in the research audit. Where color cannot
+Dating combines discovery, first use, and market-availability conventions, so
+`year_introduced` must not be interpreted as a uniform artist-market cutoff.
+For Naples Yellow, c. 1500 BCE denotes early lead-antimonate colorant evidence,
+not its later use in European paintings around 1600 CE. Where color cannot
 distinguish natural from synthetic forms, the entry uses the natural
-designation and date. Null `ci_name` values cover mixtures and other
-colorants without a Color Index generic name; they are included in `name()`
-and `historical_pigment_probability()`, but excluded from
+designation and date. Null `ci_name` values cover mixtures and
+other colorants without a Color Index generic name; they are included in
+`name()` and `historical_pigment_probability()`, but excluded from
 `closest_pigment()` matching. A missing `year_discontinued` means that the
 end date is unknown, not that production necessarily continues.
 
 Reference colors are representative display swatches, not measurements.
 Names are colorimetric approximations rather than material identifications;
 similar pigments can share a near-tie, which `return_metadata=True` reports
-through the confidence and ambiguity fields.
+through the confidence and ambiguity fields. The dataset's intended uses are
+educational color naming and heuristic chronological screening, not pigment
+identification or authentication from digital images.
 
 **Dataset license:** the artist pigment dataset is licensed separately from
 the software under [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/).
@@ -543,7 +547,7 @@ If you use this software in your research or teaching, please cite:
   author = {Semoglou, Michail},
   title = {renoir: A Python Tool for Analyzing Artist-Specific Works from WikiArt},
   year = {2026},
-  version = {3.11.0},
+  version = {3.11.1},
   doi = {10.5281/zenodo.17355170},
   url = {https://github.com/MichailSemoglou/renoir}
 }

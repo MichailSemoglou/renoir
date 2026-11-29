@@ -20,3 +20,4 @@ recursive-include docs *.md
 exclude .gitignore
 exclude verify_installation.py
 recursive-exclude tests *
+prune renoir/data/zenodo_data
