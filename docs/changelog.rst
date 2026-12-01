@@ -1,6 +1,15 @@
 Changelog
 =========
 
+3.11.2 (2026-12-01)
+-------------------
+
+Fixed
+~~~~~
+
+- Artist pigment reference colors: Titanium White now uses the Golden Heavy Body Acrylic PW6 display value ``#FAFAF8``, and Venetian Red uses the Williamsburg Italian Rosso Veneto PR102 oil-paint display value ``#874639``. Pure-white queries now return Titanium White
+- Artist pigment chronology and descriptions: Phthalo Green Yellow Shade uses the documented 1959 market-introduction year for PG36. Weld Lake uses consistent title casing, Verdigris describes darkening and browning, and Mummy Brown describes its historical human and animal origins without sensationalized phrasing
+
 3.11.1 (2026-11-29)
 -------------------
 
