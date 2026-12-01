@@ -1,11 +1,11 @@
 [
   {
     "name": "Titanium White",
-    "hex": "#E4E4E4",
+    "hex": "#FAFAF8",
     "rgb": [
-      228,
-      228,
-      228
+      250,
+      250,
+      248
     ],
     "ci_name": "PW6",
     "family": "White",
@@ -261,11 +261,11 @@
   },
   {
     "name": "Venetian Red",
-    "hex": "#C80815",
+    "hex": "#874639",
     "rgb": [
-      200,
-      8,
-      21
+      135,
+      70,
+      57
     ],
     "ci_name": "PR102",
     "family": "Red",
@@ -504,7 +504,7 @@
     ],
     "ci_name": "PG20",
     "family": "Green",
-    "description": "Bright blue-green copper acetate, prone to fading",
+    "description": "Bright blue-green copper acetate, prone to darkening and browning",
     "year_introduced": -300
   },
   {
@@ -586,7 +586,7 @@
     "year_introduced": 1852
   },
   {
-    "name": "Weld lake",
+    "name": "Weld Lake",
     "hex": "#EFE3A0",
     "rgb": [
       239,
@@ -699,7 +699,7 @@
     ],
     "ci_name": null,
     "family": "Brown",
-    "description": "Transparent bituminous brown ground from Egyptian mummies; fugitive",
+    "description": "Transparent bituminous brown historically ground from embalmed human and animal remains; fugitive",
     "year_introduced": 1550,
     "year_discontinued": 1964
   },
@@ -1224,7 +1224,7 @@
     "ci_name": "PG36",
     "family": "Green",
     "description": "Intense, transparent yellow-shade brominated copper phthalocyanine green",
-    "year_introduced": 1938
+    "year_introduced": 1959
   },
   {
     "name": "Nickel Titanate Yellow",

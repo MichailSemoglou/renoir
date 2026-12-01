@@ -533,18 +533,16 @@ class TestMatchConfidence:
 
     def test_name_metadata_includes_confidence(self):
         namer = ColorNamer(vocabulary="artist")
-        result = namer.name((228, 228, 228), return_metadata=True)
+        result = namer.name((250, 250, 248), return_metadata=True)
         assert result["name"] == "Titanium White"
         confidence = result["confidence"]
         assert confidence["tier"] == "exact"
         assert confidence["score"] == 100.0
         assert confidence["metric"] == "cie2000"
 
-    def test_pure_white_names_lead_white(self):
-        # Titanium White's reference (#E4E4E4) sits farther from pure
-        # white than Lead White (#F6F4ED)
+    def test_pure_white_names_titanium_white(self):
         namer = ColorNamer(vocabulary="artist")
-        assert namer.name((255, 255, 255)) == "Lead White"
+        assert namer.name((255, 255, 255)) == "Titanium White"
 
     def test_name_without_metadata_still_returns_string(self):
         namer = ColorNamer(vocabulary="artist")

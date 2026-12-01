@@ -29,7 +29,7 @@ FAMILIES = {
     "Yellow",
 }
 
-CI_NAME_PATTERN = re.compile(r"^[PN][A-Za-z]{1,2}\d+$")
+CI_NAME_PATTERN = re.compile(r"^(?:P|N)(?:W|Y|O|R|V|B|G|Br|Bk|M)\d+$")
 
 REQUIRED_FIELDS = {
     "name",
@@ -96,8 +96,12 @@ class TestEntryFields:
     def test_years_are_integers(self, pigments):
         for p in pigments:
             assert type(p["year_introduced"]) is int, p["name"]
+            assert p["year_introduced"] != 0, p["name"]
+            assert p["year_introduced"] <= 2026, p["name"]
             if "year_discontinued" in p:
                 assert type(p["year_discontinued"]) is int, p["name"]
+                assert p["year_discontinued"] != 0, p["name"]
+                assert p["year_discontinued"] <= 2026, p["name"]
                 assert p["year_discontinued"] >= p["year_introduced"], p["name"]
 
     def test_descriptions_non_empty(self, pigments):
@@ -166,7 +170,7 @@ class TestEntryValues:
         "Terre Verte": ("PG23", -100),
         "Naples Yellow": ("PY41", -1500),
         "Aureolin": ("PY40", 1852),
-        "Weld lake": ("NY2", -1000),
+        "Weld Lake": ("NY2", -1000),
         "Payne's Grey": (None, 1780),
         "Ivory Black": ("PBk9", -40000),
         "Lamp Black": ("PBk6", -40000),
@@ -214,7 +218,7 @@ class TestEntryValues:
         "Caput Mortuum": ("PR102", 1600),
         "Strontium Yellow": ("PY32", 1861),
         "Phthalo Turquoise": ("PB16", 1939),
-        "Phthalo Green Yellow Shade": ("PG36", 1938),
+        "Phthalo Green Yellow Shade": ("PG36", 1959),
         "Nickel Titanate Yellow": ("PY53", 1963),
         "Perylene Maroon": ("PR179", 1957),
         "Perinone Orange": ("PO43", 1953),
@@ -224,7 +228,7 @@ class TestEntryValues:
     }
 
     EXPECTED_HEX = {
-        "Titanium White": "#E4E4E4",
+        "Titanium White": "#FAFAF8",
         "Zinc White": "#FDFFF5",
         "Lead White": "#F6F4ED",
         "Cadmium Yellow Light": "#FFE303",
@@ -244,7 +248,7 @@ class TestEntryValues:
         "Alizarin Crimson": "#E32636",
         "Vermilion": "#E34234",
         "Rose Madder": "#E0115F",
-        "Venetian Red": "#C80815",
+        "Venetian Red": "#874639",
         "Indian Red": "#CD5C5C",
         "Quinacridone Magenta": "#8E3A59",
         "Dioxazine Purple": "#6A0DAD",
@@ -269,7 +273,7 @@ class TestEntryValues:
         "Terre Verte": "#56614E",
         "Naples Yellow": "#FADA5E",
         "Aureolin": "#FDEE00",
-        "Weld lake": "#EFE3A0",
+        "Weld Lake": "#EFE3A0",
         "Payne's Grey": "#536878",
         "Ivory Black": "#292421",
         "Lamp Black": "#0C0B0A",
