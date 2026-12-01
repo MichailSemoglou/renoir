@@ -10,8 +10,8 @@
     }
   ],
   "license": "MIT",
-      "version": "3.11.1",
-  "publication_date": "2026-11-29",
+  "version": "3.11.2",
+  "publication_date": "2026-12-01",
   "keywords": [
     "Python",
     "art history",
@@ -41,7 +41,7 @@
     },
     {
       "scheme": "doi",
-      "identifier": "10.5281/zenodo.24557881",
+      "identifier": "10.5281/zenodo.24658947",
       "relation": "isNewVersionOf"
     }
   ],
