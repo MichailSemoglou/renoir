@@ -489,6 +489,14 @@ through the confidence and ambiguity fields. The dataset's intended uses are
 educational color naming and heuristic chronological screening, not pigment
 identification or authentication from digital images.
 
+### Zenodo deposit
+
+The open-access deposit of *Historical Artist Pigments with Color Index Names
+and Introduction Dates* (version 1.0.0) was published on 1 December 2026. It
+includes the JSON and CSV data, a JSON Schema, stable record identifiers,
+provenance metadata, full scholarly references, and standalone validation.
+DOI: [10.5281/zenodo.24725364](https://doi.org/10.5281/zenodo.24725364).
+
 **Dataset license:** the artist pigment dataset is licensed separately from
 the software under [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 When reusing the data, attribute Michail Semoglou and the *Historical Artist
